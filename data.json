@@ -1,0 +1,36 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "first_name": "Altricks",
+            "last_name": "Alontaga",
+            "email": "axlalontaga@gmail.com",
+            "phone": "09464813726",
+            "address": "",
+            "city": "soong",
+            "created_at": "2026-05-03 10:15:02",
+            "updated_at": "2026-05-03 10:15:49"
+        },
+        {
+            "id": 2,
+            "first_name": "armian",
+            "last_name": "Alontaga",
+            "email": "armain@gmail.com",
+            "phone": "09464813726",
+            "city": "soong",
+            "created_at": "2026-05-03 10:18:18",
+            "updated_at": "2026-05-03 10:18:18"
+        },
+        {
+            "id": 3,
+            "first_name": "john",
+            "last_name": "Alontaga",
+            "email": "john@gmail.com",
+            "phone": "09464813726",
+            "city": "soong",
+            "created_at": "2026-05-03 10:24:27",
+            "updated_at": "2026-05-03 10:24:27"
+        }
+    ],
+    "next_id": 4
+}
